@@ -1,16 +1,17 @@
 # Overview
-This doc describes:
-- How to install PostgreSQL on macOS / Windows / Ubuntu (Debian-based)
-- Additional setup (= Create `mercury` table in PostgreSQL)
-- How to run the application with PostgreSQL
+This document describes:
+- Install PostgreSQL on macOS / Windows / Ubuntu (Debian-based)
+- Setup `mercury` table in PostgreSQL
+- Run the application with PostgreSQL
 
 # Install
 ## macOS
-- Recommend to use Postgres.app [Click to see instruction](https://postgresapp.com/)
-- Please make sure your command line tool works. To check if it works, open your favorite terminal and type:
+- We recommend to use Postgres.app [Click to see instruction](https://postgresapp.com/)
+- Please make sure your PostgreSQL command line tool works. To check if it works, open your favorite terminal and type:
 ```
 psql --version
 ```
+
 
 ## Windows
 
@@ -29,10 +30,9 @@ Your setup after all this is completed and everything should be working.
 If you face any password authentication errors use tips mentioned [here](https://stackoverflow.com/questions/14564644/postgres-password-authentication-fails?rq=1) or if nothing else works, change ```md5``` to ```trust``` in ```hba_conf``` file (search for this filename on your Windows Machine). Treat this as a last resort though.
 
 
-
 ## Ubuntu/debian
 
-The PostgreSQL Apt Repository supports the current LTS version of Ubuntu
+The PostgreSQL Apt Repository supports these current LTS versions of Ubuntu
 
 * Ubuntu
   * 18.04
@@ -42,7 +42,7 @@ The PostgreSQL Apt Repository supports the current LTS version of Ubuntu
 
 #### Step1:
 
-Import the GPG key for PosggreSQL packages
+Import the GPG key for PostgreSQL packages
 
 ```
 sudo apt-get install wget ca-certificates
@@ -67,10 +67,11 @@ sudo apt-get install postgresql postgresql-contrib
 
 
 
-# Additional step
+# Setup `mercury` table in the database
 ```
 psql -c 'create database mercury;' -U postgres
 ```
+
 # How to run Mercury with PostgreSQL
 - Set environment variable `DATABASE_URL` to `postgres://localhost:5432/mercury`.
 
