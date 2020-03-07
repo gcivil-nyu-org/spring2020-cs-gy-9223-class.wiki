@@ -32,15 +32,11 @@ If you face any password authentication errors use tips mentioned [here](https:/
 
 ## Ubuntu/debian
 
-The PostgreSQL Apt Repository supports the current LTS version of Ubuntu/Debian
+The PostgreSQL Apt Repository supports the current LTS version of Ubuntu
 
 * Ubuntu
   * 18.04
   * 16.04
-* Debian
-  * Buster (10.x)
-  * Stretch (9.x)
-  * Jessie (8.x)
 
 ### Command Line Installation
 
