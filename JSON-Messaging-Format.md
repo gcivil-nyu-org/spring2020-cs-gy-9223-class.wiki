@@ -7,16 +7,14 @@ Firmware on boards will read incoming sensor data and package it into the JSON f
 
 JSON messages carrying sensor data will have the following format:
 
-`
-{
-	"sensor_id": << sensor id number >>,
-	"values": {
-		"value_x" : << some value >>,
-		"value_y" : << some value >>,
-                "value_z" : << some value >>
-	}
-	"date" : << ISO 8601 date/time >>
-}
-`
+`{`
+`	"sensor_id": << sensor id number >>,`
+`	"values": {`
+`		"value_x" : << some value >>,`
+`		"value_y" : << some value >>,`
+`		"value_z" : << some value >>`
+`	}`
+`	"date" : << ISO 8601 date/time >>`
+`}`
 
 The number of fields in "values" will vary with the number of relevant fields needed per update from a particular sensor (ex: gps will have 2 fields, latitude and longitude).
