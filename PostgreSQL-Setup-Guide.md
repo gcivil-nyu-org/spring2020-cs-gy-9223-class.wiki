@@ -40,7 +40,7 @@ The PostgreSQL Apt Repository supports the current LTS version of Ubuntu
 
 ### Command Line Installation
 
-#### Step1
+#### Step1:
 
 Import the GPG key for PosggreSQL packages
 
@@ -55,7 +55,7 @@ Add the repository to your system
 sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" >> /etc/apt/sources.list.d/pgdg.list'
 ```
 
-#### Step2
+#### Step2:
 
 Install PostgreSQL
 
