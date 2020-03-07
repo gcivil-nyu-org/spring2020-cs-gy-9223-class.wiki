@@ -27,6 +27,6 @@ JSON messages carrying sensor data will have the following format:
 }
 ```
 
-The Sensor ID Number corresponds to the ID of the sensor in the database model. The Sensor ID Number will be provided to the user through the UI when creating a new sensor.
+The `sensor id number` corresponds to the ID of the sensor in the database model. The `sensor id number` will be provided to the user through the UI when creating a new sensor.
 
-The number of fields in "values" will vary with the number of relevant fields needed per update from a particular sensor (ex: gps will have 2 fields, latitude and longitude).
+The number of fields in `values` will vary with the number of relevant fields needed per update from a particular sensor (ex: gps will have 2 fields, latitude and longitude).
