@@ -4,7 +4,7 @@ The database schema will be composed of 3 models:
 * events: contains event id's, names, descriptions, and start/end dates
 * data: contains all data elements, as well as associated id's and timestamps
 
-The `data` model houses all sensor data. The data field is a jsonfield, a field in which a JSON object can be stored using Django's ORM. The JSON object stored in the jsonfield is the `values` element extracted from a given sensor message in the JSON Messaging Format.
+The `data` model houses all sensor data. The data field is a jsonfield, a field in which a JSON object can be stored using Django's ORM. The JSON object stored in the jsonfield is the `values` element extracted from a given sensor message in the [JSON Messaging Format](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/JSON-Messaging-Format).
 
 ## Converting JSON Message to Database Record
 
