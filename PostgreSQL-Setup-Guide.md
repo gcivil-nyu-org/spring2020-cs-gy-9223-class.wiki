@@ -1,10 +1,11 @@
 # Overview
-This document describes:
-- Install PostgreSQL on macOS / Windows / Ubuntu (Debian-based)
-- Setup `mercury` table in PostgreSQL
-- Run the application with PostgreSQL
+This document describes how to:
+- Install PostgreSQL on [macOS](#macos) / [Windows](#windows) / [Ubuntu (Debian-based)](#ubuntudebian)
+- [Setup `mercury` table in PostgreSQL database](#setup-mercury-table-in-the-database)
+- [Connect the program to PostgreSQL server](#connect-the-program-to-postgresql-server)
 
 # Install
+
 ## macOS
 - We recommend to use Postgres.app [Click to see instruction](https://postgresapp.com/)
 - Please make sure your PostgreSQL command line tool works. To check if it works, open your favorite terminal and type:
@@ -30,7 +31,7 @@ Your setup after all this is completed and everything should be working.
 If you face any password authentication errors use tips mentioned [here](https://stackoverflow.com/questions/14564644/postgres-password-authentication-fails?rq=1) or if nothing else works, change ```md5``` to ```trust``` in ```hba_conf``` file (search for this filename on your Windows Machine). Treat this as a last resort though.
 
 
-## Ubuntu/debian
+## Ubuntu/Debian
 
 The PostgreSQL Apt Repository supports these current LTS versions of Ubuntu
 
@@ -68,25 +69,29 @@ sudo apt-get install postgresql postgresql-contrib
 
 
 # Setup `mercury` table in the database
+
+In the project settings (`settings.py`), we name our default database as `mercury`. Now we will create this database in PostgresSQL server.
+
 ```
 psql -c 'create database mercury;' -U postgres
 ```
 
-# How to run Mercury with PostgreSQL
-- Set environment variable `DATABASE_URL` to `postgres://localhost:5432/mercury`.
 
-## One possible way to do it
-```
-DATABASE_URL=postgres://localhost:5432/mercury python manage.py runserver
-```
+# Connect the program to PostgreSQL server
 
-## Another way
+Configuration of database server can vary on each computer. In this section, we present a default set up to connect this application to a local PostgresSQL server, by setting the environment variable `DATABASE_URL`.
 
-Put `.env` file at the project root. Inside of the `.env` would be:
+Create a file named `.env` under the project root. Add the following line to the end of the file:
 ```
 DATABASE_URL=postgres://localhost:5432/mercury
 ```
 
+Alternatively, you can specify database server during launch:
+
+```
+DATABASE_URL=postgres://localhost:5432/mercury python manage.py runserver
+```
+
 ## Note
-- You don't have to do it for travis. It's done in `settings.py`
-- If you want to run with sqlite, simply put `DATABASE_URL=sqlite://db.sqlite3`
+- You don't have to set up database for Travis CI. It's done in `settings.py`.
+- If you want to run with sqlite, simply set `DATABASE_URL=sqlite://db.sqlite3`.
