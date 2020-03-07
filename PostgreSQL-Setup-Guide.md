@@ -13,7 +13,22 @@ psql --version
 ```
 
 ## Windows
-TBA
+
+#### Step 1:
+Go to [this link](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads/) and download whichever version you wish to choose (under the “Windows” Column).
+
+#### Step 2:
+Use the .exe to install it like any other windows software. Stick to defaults. Make sure to remember the password you enter on the password for superuser screen of the installation as you’ll need it later on.
+
+#### Step 3:
+A quick way to verify the installation is mentioned [here:](https://www.postgresqltutorial.com/install-postgresql/)
+The above is also a great guide that shows the step-by-step installation procedure.
+Your setup after all this is completed and everything should be working.
+
+### Possible hurdles:
+If you face any password authentication errors use tips mentioned [here](https://stackoverflow.com/questions/14564644/postgres-password-authentication-fails?rq=1) or if nothing else works, change “md5” to “trust” in hba_conf file (search for this filename on Windows Explorer). Treat this as a last resort though.
+
+
 
 ## Ubuntu/debian
 TBA
