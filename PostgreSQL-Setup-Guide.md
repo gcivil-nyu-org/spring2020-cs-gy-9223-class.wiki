@@ -31,7 +31,45 @@ If you face any password authentication errors use tips mentioned [here](https:/
 
 
 ## Ubuntu/debian
-TBA
+
+The PostgreSQL Apt Repository supports the current LTS version of Ubuntu/Debian
+
+* Ubuntu
+  * 18.04
+  * 16.04
+* Debian
+  * Buster (10.x)
+  * Stretch (9.x)
+  * Jessie (8.x)
+
+### Command Line Installation
+
+#### Step1
+
+Import the GPG key for PosggreSQL packages
+
+```
+sudo apt-get install wget ca-certificates
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
+```
+
+Add the repository to your system
+
+```
+sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" >> /etc/apt/sources.list.d/pgdg.list'
+```
+
+#### Step2
+
+Install PostgreSQL
+
+```
+sudo apt-get update
+sudo apt-get install postgresql postgresql-contrib
+#for ubuntu 18.04, please use apt install
+```
+
+
 
 # Additional step
 ```
