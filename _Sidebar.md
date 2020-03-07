@@ -1,1 +1,1 @@
-Resources for backend team
+Backend team
