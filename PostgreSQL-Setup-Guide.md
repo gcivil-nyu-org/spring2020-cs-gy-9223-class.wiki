@@ -26,7 +26,7 @@ The above is also a great guide that shows the step-by-step installation procedu
 Your setup after all this is completed and everything should be working.
 
 ### Possible hurdles:
-If you face any password authentication errors use tips mentioned [here](https://stackoverflow.com/questions/14564644/postgres-password-authentication-fails?rq=1) or if nothing else works, change “md5” to “trust” in hba_conf file (search for this filename on Windows Explorer). Treat this as a last resort though.
+If you face any password authentication errors use tips mentioned [here](https://stackoverflow.com/questions/14564644/postgres-password-authentication-fails?rq=1) or if nothing else works, change ```md5``` to ```trust``` in ```hba_conf``` file (search for this filename on your Windows Machine). Treat this as a last resort though.
 
 
 
