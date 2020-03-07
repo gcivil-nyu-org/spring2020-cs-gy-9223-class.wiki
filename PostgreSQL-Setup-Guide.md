@@ -1,14 +1,14 @@
 # Overview
 This document describes how to:
 - Install PostgreSQL on [macOS](#macos) / [Windows](#windows) / [Ubuntu (Debian-based)](#ubuntudebian)
-- [Setup `mercury` table in PostgreSQL database](#setup-mercury-table-in-the-database)
+- [Create `mercury` table in PostgreSQL database](#create-mercury-table-in-the-database)
 - [Connect the program to PostgreSQL server](#connect-the-program-to-postgresql-server)
 
 # Install
 
 ## macOS
 - We recommend to use Postgres.app [Click to see instruction](https://postgresapp.com/)
-- Please make sure your PostgreSQL command line tool works. To check if it works, open your favorite terminal and type:
+- After installation, verify the PostgreSQL command line tool works. To check this, open your favorite terminal and type:
 ```
 psql --version
 ```
@@ -17,10 +17,10 @@ psql --version
 ## Windows
 
 #### Step 1:
-Go to [this link](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads/) and download whichever version you wish to choose (under the “Windows” Column).
+Go to [this link](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads/) and download whichever version you wish to choose (under the “Windows” Column). The minimum PostgreSQL version is 1X.X.
 
 #### Step 2:
-Use the .exe to install it like any other windows software. Stick to defaults. Make sure to remember the password you enter on the password for superuser screen of the installation as you’ll need it later on.
+Use the .exe to install PostgreSQL like any other windows software. Stick to defaults. Make sure to remember the password you enter on the password for superuser screen of the installation as you’ll need it later on.
 
 #### Step 3:
 A quick way to verify the installation is mentioned [here:](https://www.postgresqltutorial.com/install-postgresql/)
@@ -33,7 +33,7 @@ If you face any password authentication errors use tips mentioned [here](https:/
 
 ## Ubuntu/Debian
 
-The PostgreSQL Apt Repository supports these current LTS versions of Ubuntu
+The PostgreSQL Apt Repository supports these current LTS versions of Ubuntu:
 
 * Ubuntu
   * 18.04
@@ -46,7 +46,7 @@ The PostgreSQL Apt Repository supports these current LTS versions of Ubuntu
 Import the GPG key for PostgreSQL packages
 
 ```
-sudo apt-get install wget ca-certificates
+sudo apt install wget ca-certificates
 wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
 ```
 
@@ -61,16 +61,14 @@ sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`
 Install PostgreSQL
 
 ```
-sudo apt-get update
-sudo apt-get install postgresql postgresql-contrib
-#for ubuntu 18.04, please use apt install
+sudo apt update
+sudo apt install postgresql postgresql-contrib
 ```
 
 
+# Create `mercury` table in the database
 
-# Setup `mercury` table in the database
-
-In the project settings (`settings.py`), we name our default database as `mercury`. Now we will create this database in PostgresSQL server.
+In the project settings (`settings.py`), we name our default database as `mercury`. This step creates this database in PostgresSQL server.
 
 ```
 psql -c 'create database mercury;' -U postgres
@@ -81,7 +79,7 @@ psql -c 'create database mercury;' -U postgres
 
 Configuration of database server can vary on each computer. In this section, we present a default set up to connect this application to a local PostgresSQL server, by setting the environment variable `DATABASE_URL`.
 
-Create a file named `.env` under the project root. Add the following line to the end of the file:
+Create a file named `.env` under the project root, if it does not exist. Add the following line to the end of the file:
 ```
 DATABASE_URL=postgres://localhost:5432/mercury
 ```
