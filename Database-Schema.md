@@ -17,3 +17,8 @@ Entry of a record into the database follows this pattern:
 
 ## Database Models Diagram
 ![db_schema](https://i.ibb.co/7pJsZD4/db-schema.png)
+
+## JSONField Explained
+A jsonfield in the `data` model will capture the one or more data values relevant to a given telematic message. Though stored in a single row, or record, in the database, a single JSON field can represent several logically grouped data elements.
+
+For example, a jsonfield representing a message from a GPS sensor would contain 2 data elements: latitude and longitude. However, a jsonfield representing a message from a temperature sensor would only contain 1 data element: temperature.
