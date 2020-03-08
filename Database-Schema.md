@@ -16,7 +16,7 @@ Entry of a record into the database follows this pattern:
 5. `sensor_id`, `value`, `time`, and `event_id`, along with a timestamp `time`, are entered into
 
 ## Database Models Diagram
-![db_schema](https://i.ibb.co/PrWNNsy/Screen-Shot-2020-03-07-at-1-42-10-AM.png)
+![db_schema](https://i.imgur.com/y7fjVxE.png)
 
 ## JSONField Explained
 A jsonfield in the `data` model will capture the one or more data values relevant to a given telematic message. Though stored in a single row, or record, in the database, a single JSON field can represent several logically grouped data elements.
