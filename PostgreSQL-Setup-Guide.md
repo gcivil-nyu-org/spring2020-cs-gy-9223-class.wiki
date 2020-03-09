@@ -1,8 +1,15 @@
-# Overview
+# TL;DR
+
 This document describes how to:
-- Install PostgreSQL on [macOS](#macos) / [Windows](#windows) / [Ubuntu (Debian-based)](#ubuntudebian)
-- [Create `mercury` table in PostgreSQL database](#create-mercury-table-in-the-database)
-- [Connect the program to PostgreSQL server](#connect-the-program-to-postgresql-server)
+1. Install PostgreSQL on [macOS](#macos) / [Windows](#windows) / [Ubuntu (Debian-based)](#ubuntudebian)
+2. [Create `mercury` table in PostgreSQL database](#create-mercury-table-in-the-database)
+3. [Connect the program to PostgreSQL server](#connect-the-program-to-postgresql-server)
+4. [Migrate the database](#migrate-the-database)
+
+## Note
+- You don't have to set up database for Travis CI. It's done in `settings.py`.
+- Unfortunately, this project relies on features that are specific to PostgreSQL, therefore, SQLite is not supported.
+
 
 # Install
 
@@ -88,12 +95,18 @@ Add the following line to the end of the file:
 DATABASE_URL=postgres://localhost:5432/mercury
 ```
 
-Alternatively, you can specify database server during launch:
+Alternatively, you can specify database server during launch*:
 
 ```
 DATABASE_URL=postgres://localhost:5432/mercury python manage.py runserver
 ```
 
-## Note
-- You don't have to set up database for Travis CI. It's done in `settings.py`.
-- If you want to run with sqlite, simply set `DATABASE_URL=sqlite://db.sqlite3`.
+*: Make sure to migrate the tables after connected to a new database.
+
+# Migrate the database
+
+As you would normally do with Django, but you don't need to know that:
+```
+python manage.py migrate`
+```
+Now, the database will be ready.
