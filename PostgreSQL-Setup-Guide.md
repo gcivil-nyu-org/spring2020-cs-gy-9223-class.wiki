@@ -6,7 +6,7 @@ This document describes how to:
 3. [Connect the program to PostgreSQL server](#connect-the-program-to-postgresql-server)
 4. [Migrate the database](#migrate-the-database)
 
-## Note
+#### Note
 - You don't have to set up database for Travis CI. It's done in `settings.py`.
 - Unfortunately, this project relies on features that are specific to PostgreSQL, therefore, SQLite is not supported.
 
