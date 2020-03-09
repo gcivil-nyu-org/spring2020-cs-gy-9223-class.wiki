@@ -2,10 +2,7 @@
 ## How to maintain team branch
 The workflow is: backend/develop -> backend-team -> master
 
-At the beginning of each sprint, the team branch should pull changes from the master branch.
-   ```
-        git pull origin master
-   ```
+Since backend-team is branch protected, syncing it with Master will have to be done via pull request. To speed up this process when backend-team is behind Master, create a branch off Master call sync-backend. Once this is done, a PR from sync-backend can be created into backend-team. DO NOT include your own code in these sync branches, ONLY include updates from master. This ensures that the entire team knows that these PRs are safe, and thus can be immediately approved and merged into backend-team by the first teammate that notices it.
 
 The develop and master branch must **only be edited through pull request** instead of the git push command
 
