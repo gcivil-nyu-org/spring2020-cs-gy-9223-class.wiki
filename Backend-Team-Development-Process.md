@@ -136,11 +136,20 @@ The develop and master branch must **only be edited through pull request** inste
 
    If we use the '--hard', all commits after the target commit will be removed. You can use git log command to check the difference. While we may reset hard by mistake, then we can use git reflog to find the commit code we need.
 
-### Reapply commits on top of another base tip
-To be continued
-
 ### Apply the changes introduced by some existing commits
-To be continued
+1. We want to merge several commits from other branches into ours. First, we use git log to find the target commit codes.
+   ```
+       git checkout other_branch
+       git log --oneline
+       23d9422 [Description]:other_branch commit 3
+       2555c6e [Description]:other_branch commit 2
+       b82ba0f [Description]:other_branch commit 1
+   ```
+2. We shift back to our branch and merge commits into it.
+   ```
+       git checkout targe_branch
+       git cherry-pick 23d9422
+   ```
 
 ## Tips
 1. Sometimes we haven't finished our work yet, but we need to checkout to another branch. And we also don't want to git add changed files. In this case, we can use git stash command to buffer the current work.
