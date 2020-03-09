@@ -79,7 +79,11 @@ psql -c 'create database mercury;' -U postgres
 
 Configuration of database server can vary on each computer. In this section, we present a default set up to connect this application to a local PostgresSQL server, by setting the environment variable `DATABASE_URL`.
 
-Create a file named `.env` under the project root, if it does not exist. Add the following line to the end of the file:
+Create a file named `.env` under the project root, if it does not exist. 
+```
+touch .env
+```
+Add the following line to the end of the file:
 ```
 DATABASE_URL=postgres://localhost:5432/mercury
 ```
