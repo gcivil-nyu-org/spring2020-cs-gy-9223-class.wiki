@@ -69,7 +69,7 @@ The develop and master branch must **only be edited through pull request** inste
 - The reviewer should say if he will do it and when, ping again if no answer
 - If you read the commit and have any opinion about all or part of it,
   say it ASAP. Checklist for reviewing:
-  + code style and basic logic
+  + is the code logic clear
   + is the comment useful
   + are new changes necessary
   + is it documented or has the documentation been updated
