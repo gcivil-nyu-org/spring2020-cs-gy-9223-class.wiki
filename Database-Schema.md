@@ -1,10 +1,10 @@
 # Database Schema
 The database schema will be composed of 5 models:
-* Venue: contains venue_id, names, descriptions, latitude and longitude
-* Event: contains event_id, names, date, descriptions and venue_id (foreign key)
-* SensorType: contains sensorType_id, names, processing_formula, and format
-* Sensor: contains sensor_id, sensor_name, sensorType_id (foreign key)
-* Measurement: contains measurement_id, timestamp, sensor_id (foreign key), event_id(foreign key) and value
+* Venue: contains uuid, names, descriptions, latitude and longitude
+* Event: contains uuid, names, date, descriptions and venue_uuid (foreign key)
+* SensorType: contains id, names, processing_formula, and format
+* Sensor: contains id, name, type_id (foreign key)
+* Measurement: contains uuid, timestamp, sensor_id (foreign key), event_uuid(foreign key) and value
 
 
 The `Measurement` model houses all sensor data. The value field is a jsonfield, a field in which a JSON object can be stored using Django's ORM. The JSON object stored in the jsonfield is the `values` element extracted from a given sensor message in the [JSON Messaging Format](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/JSON-Messaging-Format).
@@ -19,7 +19,8 @@ Entry of a record into the database follows this pattern:
 5. `sensor_id`, `value`, `timestamp`, and `event_id`, along with a timestamp `time`, are entered into the database
 
 ## Database Models Diagram
-![database model diagram](https://user-images.githubusercontent.com/59923559/76714953-64619880-6700-11ea-9af4-2cc5edff9c52.png)
+![Screen Shot 2020-03-15 at 22 30 11](https://user-images.githubusercontent.com/59923559/76718298-a5f84080-670c-11ea-9478-120ba3bacbd9.png)
+
 
 ## JSONField Explained
 A jsonfield in the `data` model will capture the one or more data values relevant to a given telematic message. Though stored in a single row, or record, in the database, a single JSON field can represent several logically grouped data elements.
