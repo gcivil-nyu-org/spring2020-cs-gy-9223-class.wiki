@@ -19,7 +19,7 @@ Entry of a record into the database follows this pattern:
 5. `sensor_id`, `value`, `timestamp`, and `event_id`, along with a timestamp `time`, are entered into the database
 
 ## Database Models Diagram
-![database model diagram](https://user-images.githubusercontent.com/59923559/76714840-bd7cfc80-66ff-11ea-8176-b4f051366552.png)
+![database model diagram](https://user-images.githubusercontent.com/59923559/76714840-bd7cfc80-66ff-11ea-8176-b4f051366552.png style="zoom:150%;")
 
 
 ## JSONField Explained
