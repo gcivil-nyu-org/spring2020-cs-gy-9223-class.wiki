@@ -8,7 +8,7 @@ This document describes how to:
 
 #### Note
 - You don't have to set up database for Travis CI. It's done in `settings.py`.
-- Unfortunately, this project relies on features that are specific to PostgreSQL, therefore, SQLite is not supported.
+- This project currently do not support SQLite, as certain components relies on features that are specific to PostgreSQL.
 
 
 # Install
