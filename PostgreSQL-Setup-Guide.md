@@ -93,6 +93,9 @@ touch .env
 Add the following line to the end of the file:
 ```
 DATABASE_URL=postgres://localhost:5432/mercury
+
+For Windows users, if having problems, try setting the line to:
+DATABASE_URL=postgres://postgres@localhost:5432/mercury
 ```
 
 Alternatively, you can specify database server during launch*:
