@@ -1,0 +1,1 @@
+The documents how to configure XBee Pro S2C modules as transceivers and how to transmit between them while attached to a **Raspberry Pi** and a **Laptop**.
