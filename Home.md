@@ -29,3 +29,25 @@ The following links are useful resources for developing on and using Mercury Tel
 [JSON Messaging Format](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/JSON-Messaging-Format): A standard JSON format is used for sending and receiving data messages. Sensor readings are encapsulated into this format on the Pi and are unpacked into the database model when received by the telemetry web app.
 
 [Database Schema](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Database-Schema) : Mercury's database follows a unique structure to allow new sensors to be added without remigrating associated Django models.
+
+### Software Guides
+
+[PostgreSQL Setup Guide](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/PostgreSQL-Setup-Guide) : Step-by-step instructions for installing PostgreSQL, creating a database table, and migrating the database.
+
+[RadioReceiver API Documentation](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/RadioReceiver-API-documentation): Documentation for using a custom Django REST API tool to get and receive JSON data messages.
+
+[Geckodriver Install Instructions](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Geckodriver---Install-instructions) : Install instructions for the Geckodriver tool
+
+### Hardware Guides
+
+[Connecting Raspberry Pi to WiFi](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Connecting-Raspberry-Pi-to-WiFi-hotspot) : Step-by-step instructions for setting up a Raspberry Pi to automatically connect to a WiFi network.
+
+[Hardware Prerequisites](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Hardware-Prerequisites) : Necessary hardware for Mercury Telemetry.
+
+### Development Info
+
+[Backend Team](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Backend-Team)
+
+[Backend Team Development Process](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Backend-Team-Development-Process)
+
+[Hardware Team Modified Gitflow](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Hardware-Team-Modified-GitFlow)
