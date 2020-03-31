@@ -71,3 +71,41 @@ The following components are required for this test:
     b. Click the “Close” button in both terminal tabs (one for each radio)
 
     c. Type messages into the console log and check to see those same messages appearing on the other radio’s terminal
+
+## Transmit / Receive from Raspberry Pi
+
+1. Connect the RPi to power using the USB-to-USB mini cable
+
+2. Connect the RPi to the Monitor via the HDMI cable, and connect the mouse and keyboard to the RPi’s USB ports
+
+3. Connect one of the configured XBee/Adapter combos to an RPi USB port
+
+4. Open a terminal on the RPi
+
+    a. Typing “ls /dev/tty*” should list all serial ports, and “ttyUSB0” should appear
+
+5. Create two files on the RPi, serial_read.py and serial_write.py using the code here
+
+    a. Modify the port line to “port=’/dev/ttyUSB0’”
+
+6. Connect the other configured XBee/Adapter combo to the laptop
+
+    a. Open XCTU, search for and find this XBee
+
+    b. Open the Terminal for that device and click “Close” button
+
+7. Test receiving on RPi (read)
+
+    a. Run “python serial_read.py” on the RPi
+
+    b. In XCTU, type in messages
+
+    c. Messages should display on the terminal on the RPi
+
+8. Test sending from RPi (write)
+
+    a. Run “python serial_write.py” on the RPi
+
+    b. In XCTU, the terminal should show the incoming counter messages
+
+    c. In any terminal on the laptop “screen /dev/tty.usb*” also shows incoming messages
