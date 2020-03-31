@@ -42,6 +42,8 @@ The following links are useful resources for developing on and using Mercury Tel
 
 [Connecting Raspberry Pi to WiFi](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Connecting-Raspberry-Pi-to-WiFi-hotspot) : Step-by-step instructions for setting up a Raspberry Pi to automatically connect to a WiFi network.
 
+[XBee Radio Configuration & Test](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/XBee-Radio-Configuration-&-Test) : Step-by-step instructions on connecting XBee radio modules to a Raspberry Pi and enabling line-of-sight radio communications between a Raspberry Pi and a laptop.
+
 [Hardware Prerequisites](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Hardware-Prerequisites) : Necessary hardware for Mercury Telemetry.
 
 ### Development Info
