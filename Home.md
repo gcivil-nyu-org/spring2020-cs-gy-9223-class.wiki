@@ -1,12 +1,12 @@
 Welcome to the Mercury Telemetry wiki!
 
-## Mercury Telemetry
+# Mercury Telemetry
 
 This project is an open source, general purpose telemetry application intended for university and amateur vehicle competition teams. Mercury Telemetry can be used to collect remote measurements from competition vehicles, then relay and display them to inform the vehicle's crew of key status indicators.
 
 Collection of basic, generally useful data points like speed, acceleration, orientation, and GPS location will be covered in the project. If other data points not covered in this project would be useful for a vehicle team, Mercury Telemetry's modular design is intended to be easy to modify to fit new data collection use cases.
 
-## Mercury Structure
+# Mercury Structure
 
 Mercury Telemetry is comprised of two main systems: Hardware and Software. Hardware covers data collection sensors, structuring of the data, and transmission off of the vehicle. Software covers reception of the transmitted data, storage in a database, and useful data visualization.
 
