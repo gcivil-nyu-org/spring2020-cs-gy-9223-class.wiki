@@ -6,7 +6,7 @@ This project is an open source, general purpose telemetry application intended f
 
 Collection of basic, generally useful data points like speed, acceleration, orientation, and GPS location will be covered in the project. If other data points not covered in this project would be useful for a vehicle team, Mercury Telemetry's modular design is intended to be easy to modify to fit new data collection use cases.
 
-# Mercury Structure
+# Project Structure
 
 Mercury Telemetry is comprised of two main systems: Hardware and Software. Hardware covers data collection sensors, structuring of the data, and transmission off of the vehicle. Software covers reception of the transmitted data, storage in a database, and useful data visualization.
 
