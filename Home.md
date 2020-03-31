@@ -19,3 +19,13 @@ Raspberry Pis are Mercury's main computers. Mercury's base structure uses two Ra
 The software for this project is a Django web app that can be hosted either on a local device (laptop, desktop, etc.) or on a remote server, to be accessed by laptops and tablets via the internet. The software receives data sent from the Raspberry Pis and stores it in a database. The web app can be used to reconfigure the database models to add or remove sensors.
 
 The app leverages Grafana, a data analytics and monitoring tool, to visualize incoming data in useful charts. Data like speed and acceleration can be shown over time.
+
+# Resources
+
+The following links are useful resources for developing on and using Mercury Telemetry.
+
+### Data Structure
+
+[JSON Messaging Format](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/JSON-Messaging-Format): A standard JSON format is used for sending and receiving data messages. Sensor readings are encapsulated into this format on the Pi and are unpacked into the database model when received by the telemetry web app.
+
+[Database Schema](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Database-Schema) : Mercury's database follows a unique structure to allow new sensors to be added without remigrating associated Django models.
