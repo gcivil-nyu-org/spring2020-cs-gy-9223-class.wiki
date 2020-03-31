@@ -31,16 +31,6 @@ The following components are required for this test:
 
     f. For **ZigBee**: (XB1 & XB2) Click “Update”, select firmware “ZIGBEE TH PRO -> 4061”, then update
 
-        (XB1) Select the radio module from the list on the left
-`PID	1234`
-`DL	FFFF`
-`NI	COORDINATOR	(optional)`
-`CE	ENABLE`
-
-        (XB2) Select the radio module from the list on the left
-`PID	1234`
-`DL	0`
-`NI	ROUTER		(optional)`
-`CE	DISABLE`
+         (XB1) Select the radio module from the list on the left
 
     g. For **802.15.4**: (XB1 & XB2) Click “Update” and select firmware “802.15.4 TH PRO -> 2003”, then update
