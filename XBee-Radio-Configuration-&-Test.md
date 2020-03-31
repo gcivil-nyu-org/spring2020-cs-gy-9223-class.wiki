@@ -65,6 +65,9 @@ The following components are required for this test:
         CE	ENDDEVICE [0]
 
 4. Test transmission
+
     a. Click the terminal window at the top right
+
     b. Click the “Close” button in both terminal tabs (one for each radio)
+
     c. Type messages into the console log and check to see those same messages appearing on the other radio’s terminal
