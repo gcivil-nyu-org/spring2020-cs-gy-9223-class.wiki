@@ -20,10 +20,15 @@ The following components are required for this test:
 3. Configure first radio ([Video Tutorial](https://www.youtube.com/watch?v=cf3RLBg4t5s))
 
     a. Connect XBee to adapter board, and the adapter board to laptop USB port using the USB A-to-B cable
+
     b. Launch XCTU
+
     c. Click “Discover Radio” button at the top left
+
     d. Select listed USB serial port (ex. On Mac: usbserial-DN05UVKN)
+
     e. Click Next and Finish
+
     f. For ZigBee: (XB1 & XB2) Click “Update”, select firmware “ZIGBEE TH PRO -> 4061”, then update
 
 
