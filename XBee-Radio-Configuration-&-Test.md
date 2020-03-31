@@ -56,9 +56,15 @@ The following components are required for this test:
         MY	0
         CE	COORDINATOR [1]
 
-    (XB2) Select the radio module from the list on the left
+    (XB1) Select the radio module from the list on the left
+
         CH	C
         PID	1234
         DL	0
         MY	1
-        CE	ENDDEVICE
+        CE	ENDDEVICE [0]
+
+4. Test transmission
+    a. Click the terminal window at the top right
+    b. Click the “Close” button in both terminal tabs (one for each radio)
+    c. Type messages into the console log and check to see those same messages appearing on the other radio’s terminal
