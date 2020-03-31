@@ -16,7 +16,7 @@ The following components are required for this test:
 ## Configure XBee Radio using XCTU
 
 1. Download XCTU from [here](https://www.digi.com/products/embedded-systems/digi-xbee/digi-xbee-tools/xctu#productsupport-utilities)
-2. Designate the radios at XB1 and XB2
+2. Designate the radios as XB1 and XB2
 3. Configure first radio ([Video Tutorial](https://www.youtube.com/watch?v=cf3RLBg4t5s))
 
     a. Connect XBee to adapter board, and the adapter board to laptop USB port using the USB A-to-B cable
@@ -48,10 +48,17 @@ The following components are required for this test:
 
     g. For **802.15.4**: (XB1 & XB2) Click “Update” and select firmware “802.15.4 TH PRO -> 2003”, then update
 
-    (XB2) Select the radio module from the list on the left
+    (XB1) Select the radio module from the list on the left
 
+        CH	C
+        PID	1234
+        DL	FFFF
+        MY	0
+        CE	COORDINATOR [1]
+
+    (XB2) Select the radio module from the list on the left
+        CH	C
         PID	1234
         DL	0
-        NI	ROUTER		(optional)
-        CE	DISABLE
-        JV	ENABLE
+        MY	1
+        CE	ENDDEVICE
