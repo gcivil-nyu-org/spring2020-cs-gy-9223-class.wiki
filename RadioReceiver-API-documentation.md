@@ -188,6 +188,8 @@
 
   The port argument is required but its value will not affect the script with --fake argument
 
+  Make sure there have been related events and sensors in your database.
+
   ```
     python3 ./scripts/radioport.py --uuid d81cac8d-26e1-4983-a942-1922e54a943d --port /dev/tty.SOC --fake --data '{"sensor_id": 1, "values": {"power": "2", "speed": 1}, "date": "2020-02-02T20:21:22"}'
   ```
