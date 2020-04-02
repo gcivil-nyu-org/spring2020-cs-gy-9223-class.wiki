@@ -2,9 +2,7 @@
 
 This document describes how to:
 1. Install PostgreSQL on [macOS](#macos) / [Windows](#windows) / [Ubuntu (Debian-based)](#ubuntudebian)
-2. [Create `mercury` table in PostgreSQL database](#create-mercury-table-in-the-database)
-3. [Connect the program to PostgreSQL server](#connect-the-program-to-postgresql-server)
-4. [Migrate the database](#migrate-the-database)
+2. [Additional Setup](#additional-setup)
 
 #### Note
 - You don't have to set up database for Travis CI. It's done in `settings.py`.
@@ -72,45 +70,42 @@ sudo apt update
 sudo apt install postgresql postgresql-contrib
 ```
 
+# Additional Setup
 
-# Create `mercury` table in the database
-
-In the project settings (`settings.py`), we name our default database as `mercury`. This step creates this database in PostgresSQL server.
-
+Run the setup script
 ```
-psql -c 'create database mercury;' -U postgres
+scripts/setup.sh
 ```
 
+In case you failed, edit the `.env` file at the project root to reflect your environments. Please refer to the following possible form of valid `.env` files for more information.
 
-# Connect the program to PostgreSQL server
+## Examples of valid `.env` file
+```
+DB=postgres          
+```
 
-Configuration of database server can vary on each computer. In this section, we present a default set up to connect this application to a local PostgresSQL server, by setting the environment variable `DATABASE_URL`.
+```
+DB=postgres
+DB_UER=postgres
+DB_HOST=localhost
+DB_PORT=5432
+```
 
-Create a file named `.env` under the project root, if it does not exist. In the default settings, this file is ignored by git, so it stays on the machine.
 ```
-touch .env
+DB=postgres
+DB_UER=your-db-username
+DB_PASSWORD=your-db-password
 ```
-Add the following line to the end of the file:
-```
-DATABASE_URL=postgres://localhost:5432/mercury
-```
-**For Windows users**, if having problems, try setting the line to:
+
 ```
 DATABASE_URL=postgres://postgres@localhost:5432/mercury
 ```
 
-Alternatively, you can specify database server during launch*:
-
 ```
-DATABASE_URL=postgres://localhost:5432/mercury python manage.py runserver
+DATABASE_URL=postgres://localhost/mercury
 ```
 
-*: Make sure to migrate the tables after connected to a new database.
-
-# Migrate the database
-
-As you would normally do with Django, but you don't need to know that:
-```
-python manage.py migrate`
-```
-Now, the database will be ready.
+## What `scripts/setup.sh` does
+- Create `mercury` table in the database if needed
+- migration
+- For more information, see [scripts/setup.sh](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/blob/master/scripts/setup.sh#L79)
