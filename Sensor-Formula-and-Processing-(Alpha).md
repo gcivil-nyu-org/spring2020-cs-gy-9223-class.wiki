@@ -1,10 +1,28 @@
 The processing formula is currently in [`backend/processing-formula`](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/tree/backend/formula-processing) branch.
 
-Here is an excerpt of the things we used in the demo on April 1.
-
 Unit Tests for this app is still undergoing. There might be some errors when you run on your computer.
 
+The new structure of the app:
+
+`ag_data/`
+
+- `formulas/`: everything related to formula processing
+    - `ingestion_engine.py`: the IngestionEngine class to receive and process incoming sensor measurements
+    - `system/`: built-in collections of sensor formulas that ship with the product
+        - `mercury_formulas.py`: the first collection of sensor formulas
+    - `user/`: user's formula collections
+        - `alice_formulas.py`: a collection of user's collection entitled Alice
+        - `bob_formulas.py`: a collection of user's collection entitled Alice
+- `presets/`: functions and presets that provide built-in presets, and helper functions for managing sample data.
+    - `built_in_sensor_types.py`
+    - `helpers.py`
+    - `sample_user_data.py`
+- `utilities.py`: functions that help with usage of data model, that will be used by other modules
+- `...`
+
+
 ### demo script in Django Shell
+Here is an excerpt of the things we used in the demo on April 1.
 
 create built-in sensor types in the database
 
