@@ -2,7 +2,7 @@ The processing formula is currently in [`backend/processing-formula`](https://gi
 
 Unit Tests for this app is still undergoing. There might be some errors when you run on your computer.
 
-The new structure of the app:
+## The new structure of the app
 
 `ag_data/`
 
@@ -21,7 +21,7 @@ The new structure of the app:
 - `...`
 
 
-### demo script in Django Shell
+## Demo script
 Here is an excerpt of the things we used in the demo on April 1.
 
 create built-in sensor types in the database
