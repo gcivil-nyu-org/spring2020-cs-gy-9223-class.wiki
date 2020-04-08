@@ -35,9 +35,11 @@ The number of fields in `values` will vary with the number of relevant fields ne
 The Python module `json` allows JSON formatted messages to be encoded and decoded to facility both easy access and easy transmission. When encoded, JSON messages can be easy transmitted via serial, while when decoded, JSON messages can be easily indexed into. Switched between the two can be done as follows:
 
 From encoded to decoded JSON
+
 `decoded_json = json.load(encoded_json)`
 
 From decoded to encoded JSON
+
 `encoded_json = json.dumps(decoded_json)`
 
 ### Decoded JSON
