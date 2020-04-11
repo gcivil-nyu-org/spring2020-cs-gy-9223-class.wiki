@@ -48,8 +48,6 @@ The following links are useful resources for developing on and using Mercury Tel
 
 ### Development Info
 
-[Backend Team](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Backend-Team)
-
 [Backend Team Development Process](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Backend-Team-Development-Process)
 
 [Hardware Team Modified Gitflow](https://github.com/gcivil-nyu-org/spring2020-cs-gy-9223-class/wiki/Hardware-Team-Modified-GitFlow)
