@@ -27,5 +27,7 @@ A jsonfield in the `data` model will capture the one or more data values relevan
 
 For example, a jsonfield representing a message from a GPS sensor would contain 2 data elements: latitude and longitude. However, a jsonfield representing a message from a temperature sensor would only contain 1 data element: temperature.
 
+The purpose of Jsonfield in model is clearly explained above, here we also need to know that usually the Json object will be sent as String format instead of dict-like format, but that will not affect anything in our backend, we handled this properly, the dict-like object will be parsed from Json String and get processed in the following actions.
+
 ## formula field in SensorType model Explained
 Formula is used to identify a specific handler (method) to process the data received by API.
