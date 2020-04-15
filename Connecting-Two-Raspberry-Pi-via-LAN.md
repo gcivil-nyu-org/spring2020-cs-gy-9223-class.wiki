@@ -13,6 +13,7 @@ Steps to connect Raspberry Pis via LAN:
    ```
    ifconfig eth0 | grep "inet " | awk '{print $2}'
    ```
+   **NOTE**: If IP address of the LAN connection is not shown using the above command, reboot LAN cable and reboot both Pis
 
 Steps to test the connection:
 1. On the first Pi, run a `SimpleHTTPServer` using the following command.
