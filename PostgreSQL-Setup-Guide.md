@@ -22,7 +22,7 @@ psql --version
 ## Windows
 
 #### Step 1:
-Go to [this link](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads/) and download whichever version you wish to choose (under the “Windows” Column). The minimum PostgreSQL version is 1X.X.
+Go to [this link](http://www.enterprisedb.com/thank-you-downloading-postgresql?cid=48) and download will begin automatically. The PostgreSQL version will be 12.
 
 #### Step 2:
 Use the .exe to install PostgreSQL like any other windows software. Stick to defaults. Make sure to remember the password you enter on the password for superuser screen of the installation as you’ll need it later on.
