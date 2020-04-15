@@ -29,8 +29,11 @@ For example, a jsonfield representing a message from a GPS sensor would contain 
 
 The purpose of Jsonfield in model is clearly explained above, here we also need to know that usually the Json object will be sent as String format instead of dict-like format, but that will not affect anything in our backend, we handled this properly, the dict-like object will be parsed from Json String and get processed in the following actions.
 
+Here is an example of Json object for sensortype, the measurement data follow the same scenario.
+
 ```
-{
+    #Example for a sensortype record, refer to model.py to learn more details about this model 
+    {
         "model": "ag_data.agsensortype",
         "pk": 1,
         "fields": {
