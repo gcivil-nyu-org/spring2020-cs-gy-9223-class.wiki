@@ -21,4 +21,4 @@
 
 8. Make sure the `db.user` you fill in the engine0 file is present as a user in your local installation of Postgres and has a password. If not, create/alter the user with a password. This is very important.
 
-9. Finally, add `.../symmetricds/bin` in your `Path` environment variable. Now you should be able to run symmetricds on your machine so open command prompt in the project repository and then type `sym`. Symmetricds will automatically start synchronization between local and herkou instance.
+9. Finally, add `.../symmetricds/bin` in your `Path` environment variable. Now you should be able to run symmetricds on your machine so open command prompt in the project repository and then type `sym`. Symmetricds is configured now.
