@@ -16,7 +16,7 @@ Entry of a record into the database follows this pattern:
 2. Relevant 'sensor_id' and 'sensorType_id' is determined from the JSON message
 3. `values` field is extracted from the JSON message
 4. Current active event (if any) is determined for `event_id`
-5. `sensor_id`, `value`, `timestamp`, and `event_id`, along with a timestamp `time`, are entered into the database
+5. `sensor_id`, `value`, `timestamp`, and `event_id` are entered into the database
 
 ## Database Models Diagram
 ![Screen Shot 2020-03-15 at 22 30 11](https://user-images.githubusercontent.com/59923559/76718298-a5f84080-670c-11ea-9478-120ba3bacbd9.png)
