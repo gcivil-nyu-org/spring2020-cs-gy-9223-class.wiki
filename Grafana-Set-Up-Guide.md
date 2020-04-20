@@ -1,4 +1,4 @@
-# Localhost Grafana Set-up
+# Grafana Set-up
 ## 1. Install Grafana on your machine and start the Grafana server
 
 [Grafana installation guides](https://grafana.com/docs/grafana/latest/installation/)
