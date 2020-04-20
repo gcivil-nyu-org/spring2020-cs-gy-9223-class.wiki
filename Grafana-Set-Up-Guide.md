@@ -1,4 +1,4 @@
-# Local grafana
+# Localhost Grafana Set-up
 ## 1. Install Grafana on your machine and start the Grafana server
 
 [Grafana installation guides](https://grafana.com/docs/grafana/latest/installation/)
@@ -68,10 +68,24 @@ password: admin
 ``` 
 
 ## 3. Create an admin API token
+1. Go to http://localhost:3000/org/apikeys
+2. Create a new administrative API key: 
 
+- Click **Add API key**:
+    - Provide a **key name** (anything you like)
+    - Change **role** from Viewer to **Admin**
+    - Leave **"time to live"** empty
+-  Click **Add**: 
+    - Copy the generated admin API key (e.g. `eyJrIjoiR2R5cERqY0NHVm9tZXhZMU11anlkaVFXVXJ2Rkc1MTAiLCJuIjoiYXBpX2tleSIsImlkIjoxfQ==`) and store it somewhere.
 
-## 5. Use the admin API token to create a GFConfig in mercury
-## 6. How to edit the Grafana instance directly from Grafana (update/reset panels, delete dashboard). 
-## 7. Useful actions in Grafana
+## 4. Use the admin API token to create a Grafana instance in the app
+1. Launch local version of app (`python3 manage.py runserver`) or go to deployment. 
+2. Go to Configure Grafana page
+3. Create a new Grafana instance by filling out the form: 
 
-# Remote-hosted grafana
+- **Label**: Whatever you like (e.g. 'local')
+- **Hostname**: http://localhost:3000
+- **API token**: Paste the admin API key you generated in (3) 
+
+4. You should now see a Grafana instance listed in the table or an error message indicating what went wrong.  
+5. Happy grafana-ing!
