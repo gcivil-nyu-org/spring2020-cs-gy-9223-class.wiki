@@ -86,14 +86,14 @@ DB=postgres
 
 ```
 DB=postgres
-DB_UER=postgres
+DB_USER=postgres
 DB_HOST=localhost
 DB_PORT=5432
 ```
 
 ```
 DB=postgres
-DB_UER=your-db-username
+DB_USER=your-db-username
 DB_PASSWORD=your-db-password
 ```
 
