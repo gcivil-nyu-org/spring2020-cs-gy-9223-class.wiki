@@ -1,4 +1,4 @@
-For Linux/Ubuntu:
+**For Linux/Ubuntu**:
 ```
   wget https://github.com/mozilla/geckodriver/releases/download/v0.26.0/geckodriver-v0.26.0-linux64.tar.gz
   tar xvfz geckodriver*.tar.gz
