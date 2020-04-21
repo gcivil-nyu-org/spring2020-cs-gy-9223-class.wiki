@@ -1,4 +1,12 @@
-For mac:
+For Linux/Ubuntu:
+```
+  wget https://github.com/mozilla/geckodriver/releases/download/v0.26.0/geckodriver-v0.26.0-linux64.tar.gz
+  tar xvfz geckodriver*.tar.gz
+  mv geckodriver ~/.local/bin
+  rm geckodriver*.tar.gz
+```
+
+**For mac**:
 ```
 >>> brew install geckodriver
 ...
@@ -7,7 +15,7 @@ For mac:
 >>> export PATH=$PATH:/path/to/geckodriver
 ``` 
 
-For Windows 10
+**For Windows 10**
 Download the Geckodriver file from:
 https://github.com/mozilla/geckodriver/releases
 
