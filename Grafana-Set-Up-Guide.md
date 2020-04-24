@@ -90,4 +90,10 @@ password: admin
 - **API token**: Paste the admin API key you generated in (3) 
 
 4. You should now see a Grafana instance listed in the table or an error message indicating what went wrong.  
-5. Happy grafana-ing!
+5. Add the GPS TrackMap plugin
+- If you are running local grafana, invoke:
+```
+grafana-cli plugins install pr0ps-trackmap-panel
+```
+- If you're on remote grafana, navigate to the [Grafana plugins page](https://grafana.com/grafana/plugins)
+6. Happy grafana-ing!
