@@ -91,10 +91,12 @@ password: admin
 
 4. You should now see a Grafana instance listed in the table or an error message indicating what went wrong.  
 ## 5. Add the GPS TrackMap plugin
-- If you are running local grafana, invoke:
+- If you are running local grafana:
+    - Invoke:
 ```
 grafana-cli plugins install pr0ps-trackmap-panel
 ```
+    - Restart the grafana server (see the specific instruction for your OS above)
 - If you're on remote grafana:
     - Navigate to the [TrackMap plugin](https://grafana.com/grafana/plugins/pr0ps-trackmap-panel)
     - `Install Plugin`
