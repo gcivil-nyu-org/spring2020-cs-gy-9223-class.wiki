@@ -1,7 +1,7 @@
 ## Connecting Sense Hat to Raspberry Pi
 Connecting the Sense Hat to a Raspberry Pi is very straightforward: power off the Pi and connect the 40-pin connector on the bottom of the Sense Hat with the 40 pins on the top of the Raspberry Pi.
 
-When the Pi is powered up, an led should flash on the Sense Hat.
+When the Pi is powered up, an LED should flash on the Sense Hat.
 
 ## Installing the Sense Hat Module
 The module `sense_hat` should come installed by default on Raspberry Pi 3's. If not, it can be installed using
