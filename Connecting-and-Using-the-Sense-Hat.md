@@ -1,5 +1,3 @@
-# Connecting and Using the Sense Hat
-
 ## Connecting Sense Hat to Raspberry Pi
 Connecting the Sense Hat to a Raspberry Pi is very straightforward: power off the Pi and simply connect the 40-pin connector on the bottom of the Sense Hat with the 40 pins on the top of the Raspberry Pi.
 
