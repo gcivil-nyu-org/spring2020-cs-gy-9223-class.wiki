@@ -12,7 +12,7 @@ This document describes how to:
 # Install
 
 ## macOS
-- We recommend to use Postgres.app [Click to see instruction](https://postgresapp.com/)
+- We recommend to use Postgres.app. [Click to see instruction](https://postgresapp.com/).
 - After installation, verify the PostgreSQL command line tool works. To check this, open your favorite terminal and type:
 ```
 psql --version
