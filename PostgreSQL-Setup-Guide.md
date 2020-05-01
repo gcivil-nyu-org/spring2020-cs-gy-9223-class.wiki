@@ -1,8 +1,8 @@
-# TL;DR
+## TL;DR
 
 This document describes how to:
 1. Install PostgreSQL on [macOS](#macos) / [Windows](#windows) / [Ubuntu (Debian-based)](#ubuntudebian)
-2. [Additional Setup](#additional-setup)
+2. [Use PostgreSQL in this program](#use-postgresql-in-this-program)
 
 #### Note
 - You don't have to set up database for Travis CI. It's done in `settings.py`.
@@ -70,7 +70,7 @@ sudo apt update
 sudo apt install postgresql postgresql-contrib
 ```
 
-# Additional Setup
+# Use PostgreSQL in this program
 
 Run the setup script
 ```
