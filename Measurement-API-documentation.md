@@ -41,6 +41,7 @@
 
   * **Code:** HTTP_400_BAD_REQUEST <br />
     **Content:** `{ error : "Missing enable value in url" }`
+
   * **Code:** HTTP_404_NOT_FOUND<br />
     **Content(Invalid event uuid):** `{ error : "Event uuid not found" }`
 
@@ -52,6 +53,14 @@
       "measurement_event":["Invalid pk \\"d81cac8d-26e1-4983-a942-1922e54a943d\\" - object does not exist."]
     }
     ```
+
+  * **Code:** 415 Unsupported Media Type <br />
+
+    **Reason(Wrong request content datatype):**
+    Raised if there are no parsers that can handle the content type of the request data when accessing request.data. In our project, Django Rest Framework includes JSONParser by default. So when you pass the request to Django Rest Framework API, you should make sure the overload of your request should be application/json format, just like what we showed above.
+
+By default this exception results in a response with the HTTP status code "415 Unsupported Media Type".
+
 
 *  **Example url and response**
 
