@@ -70,6 +70,29 @@ sudo apt update
 sudo apt install postgresql postgresql-contrib
 ```
 
+
+## RPM_based Linux
+Install postgresql
+```
+# dnf is yum's successor. In Fedora31/32, you can still use yum as package manager
+sudo dnf install postgresql-server postgresql-contrib
+```
+
+Start postgresql
+```
+sudo /usr/bin/postgresql-setup --initdb --unit postgresql
+sudo systemctl enable postgresql
+sudo systemctl start postgresql
+```
+
+Create mercury table in postgresql
+```
+sudo -u postgres psql postgres
+
+# In postgresql CLI
+create database mercury;
+```
+
 # Use PostgreSQL in this program
 
 Run the setup script
