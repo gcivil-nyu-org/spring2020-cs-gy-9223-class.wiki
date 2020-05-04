@@ -55,6 +55,46 @@ sudo update-rc.d grafana-server defaults
 ./bin/grafana-server web
 ```
 
+### RPM-based linex
+- [RPM-based linex instructions](https://grafana.com/docs/grafana/latest/installation/rpm/) 
+1. Install Grafana
+```
+# DNF is yum's successor. In Fedora31/32, you can still use yum as package manager
+sudo dnf install grafana
+```
+
+2. Start the Grafana service using `systemd`, `init.d`, or by executing the binary:
+
+- Use `systemd`:
+
+```
+# To start the service and verify that the service has started:
+sudo systemctl daemon-reload
+sudo systemctl start grafana-server
+sudo systemctl status grafana-server
+
+# Configure the Grafana server to start at boot:
+sudo systemctl enable grafana-server.service
+```
+
+- Use `init.d`:
+
+```
+# To start the service and verify that the service has started:
+sudo service grafana-server start
+sudo service grafana-server status
+
+# Configure the Grafana server to start at boot:
+sudo /sbin/chkconfig --add grafana-server
+```
+
+- Execute the binary
+
+```
+# Note: The grafana-server binary .tar.gz needs the working directory to be the root install directory where the binary and the public folder are located.
+./bin/grafana-server web
+```
+
 ### Windows:
 [Windows instructions](https://grafana.com/docs/grafana/latest/installation/windows/)
 1. [Download Open Source Edition of Grafana for Windows](https://grafana.com/grafana/download?platform=windows)
